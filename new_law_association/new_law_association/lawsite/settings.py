@@ -2,8 +2,14 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "change-me-in-production"
-DEBUG = True
-ALLOWED_HOSTS = []
+DEBUG = False
+ALLOWED_HOSTS = [ 'new-law-association.onrender.com',
+    'localhost',
+    '127.0.0.1',
+    ]
+CSRF_TRUSTED_ORIGINS = [
+    'https://new-law-association.onrender.com',
+]
 
 INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
@@ -49,3 +55,4 @@ FIRM = {
     "email": "lawyerpoonamallee@gmail.com,kgsadmk@gmail.com",
     "hours": "Mon–Sat, 10:00 am – 6:00 pm",
 }
+
