@@ -1,8 +1,0 @@
-{% extends "core/base.html" %}
-{% block title %}Our lawyers – {{ FIRM.name }}{% endblock %}
-{% block content %}
-<section class="section">
-  <h1>Our lawyers</h1>
-  <div class="grid two">{% for l in lawyers %}{% include "core/_lawyer_card.html" %}{% empty %}<p>No lawyers added yet. Add them in the admin.</p>{% endfor %}</div>
-</section>
-{% endblock %}
