@@ -3,7 +3,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "change-me-in-production"
 DEBUG = False
-ALLOWED_HOSTS = [ 'new-law-association.onrender.com',
+ALLOWED_HOSTS = [
+    'new-law-association.onrender.com',
     'localhost',
     '127.0.0.1',
     ]
