@@ -1,0 +1,54 @@
+:root{--ink:#151a26;--indigo:#1d2a4a;--brass:#a67c37;--oxblood:#6e3440;--paper:#f6f7f9;--line:#d9dde5;--white:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e8eaf0;--indigo:#0f1626;--paper:#121826;--line:#2a3347;--white:#1a2234;--brass:#c9a063}}
+*{box-sizing:border-box}
+body{margin:0;font:400 1rem/1.65 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.brand{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.2}
+h1{font-size:clamp(2rem,4.5vw,3.2rem);margin:0 0 1rem}
+h2{font-size:1.6rem;margin:2rem 0 .8rem}
+h3{margin:.2rem 0}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.site-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 5vw;background:var(--indigo);color:#f2efe6}
+.brand{font-size:1.35rem;font-weight:700;text-decoration:none}
+nav{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none}nav a:not(.btn):hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--brass);color:#14100a;padding:.8rem 1.4rem;border:0;border-radius:2px;font:600 1rem "Public Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}.btn-sm{padding:.45rem 1rem;font-size:.9rem}
+.link{color:var(--oxblood);font-weight:600}@media (prefers-color-scheme:dark){.link{color:var(--brass)}}
+.hero{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:center;padding:4rem 5vw;color:#f2efe6;background:linear-gradient(105deg,rgba(12,18,34,.88) 0%,rgba(20,30,56,.7) 55%,rgba(20,30,56,.55) 100%),url("img/hero.jpg") center/cover no-repeat var(--indigo)}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero p{max-width:46ch;font-size:1.1rem;margin-bottom:1.6rem}
+.hero-lawyers{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.lawyer-card{display:block;background:var(--white);color:var(--ink);text-decoration:none;border-top:4px solid var(--brass);transition:transform .2s}
+.lawyer-card:hover{transform:translateY(-4px)}
+.lawyer-card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.lawyer-card-body{padding:1rem 1.1rem 1.2rem}
+.lawyer-card-body p{margin:.3rem 0;font-size:.95rem}
+.role{color:var(--brass);font-weight:600}
+.more{color:var(--oxblood);font-weight:600;font-size:.95rem}
+.more::after{content:" \203A"}
+@media (prefers-color-scheme:dark){.more{color:var(--brass)}}
+.section{padding:3.5rem 5vw}.narrow{max-width:760px;margin:auto}
+.band{background:var(--white)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(280px,360px))}
+.area{padding:1.2rem 1.3rem;border-left:3px solid var(--brass);background:var(--white)}
+blockquote{margin:0;padding:1.2rem;border:1px solid var(--line);background:var(--paper)}
+blockquote footer{color:var(--brass);font-weight:600;font-size:.9rem}
+.facts{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:2rem}
+.facts strong{display:block;font:700 1.5rem "Libre Caslon Text",serif}
+.profile{display:grid;grid-template-columns:320px 1fr;gap:3rem;max-width:1100px;margin:auto}
+.profile aside img{width:100%;aspect-ratio:4/5;object-fit:cover;border-top:4px solid var(--brass)}
+.profile dl{margin:1rem 0}.profile dt{font-weight:600;font-size:.85rem;color:var(--brass);margin-top:.7rem}.profile dd{margin:0}
+.profile article{max-width:68ch}.back{margin:0}
+.form .field{margin-bottom:1.1rem}
+.form label{display:block;font-weight:600;margin-bottom:.3rem}
+.form input,.form select,.form textarea{width:100%;padding:.65rem .75rem;border:1px solid var(--line);border-radius:2px;font:inherit;background:var(--white);color:var(--ink)}
+.error{color:#b3261e;margin:.3rem 0 0;font-size:.9rem}
+.messages{padding:1rem 5vw 0}.msg{padding:.9rem 1.1rem;border-left:4px solid var(--brass);background:var(--white);margin:0}
+.msg.success{border-color:#2e7d4f}.msg.error{border-color:#b3261e}
+.site-footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;padding:2.5rem 5vw;background:var(--indigo);color:#d8d4c8;font-size:.95rem}
+.site-footer p{margin:.2rem 0}.disclaimer{grid-column:1/-1;font-size:.82rem;opacity:.75;border-top:1px solid #ffffff30;padding-top:1rem}
+@media (max-width:860px){.hero,.profile{grid-template-columns:1fr}.hero{padding:2.5rem 5vw}}
+@media (max-width:480px){.hero-lawyers{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
