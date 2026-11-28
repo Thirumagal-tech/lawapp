@@ -1,0 +1,29 @@
+{% extends "core/base.html" %}
+{% block title %}{{ lawyer.name }} – {{ FIRM.name }}{% endblock %}
+{% block content %}
+<section class="section profile">
+  <aside>
+    <img src="{{ lawyer.photo.url }}" alt="Portrait of {{ lawyer.name }}">
+    <dl>
+      <dt>Experience</dt><dd>{{ lawyer.experience_years }} years</dd>
+      {% if lawyer.bar_enrollment %}<dt>Bar enrollment</dt><dd>{{ lawyer.bar_enrollment }}</dd>{% endif %}
+      {% if lawyer.language_list %}<dt>Languages</dt><dd>{{ lawyer.language_list|join:", " }}</dd>{% endif %}
+      {% if lawyer.email %}<dt>Email</dt><dd><a href="mailto:{{ lawyer.email }}">{{ lawyer.email }}</a></dd>{% endif %}
+      {% if lawyer.phone %}<dt>Phone</dt><dd>{{ lawyer.phone }}</dd>{% endif %}
+    </dl>
+    <a class="btn" href="{% url 'appointment' %}?lawyer={{ lawyer.slug }}">Book with {{ lawyer.name }}</a>
+  </aside>
+  <article>
+    <p class="back"><a class="link" href="{% url 'lawyer_list' %}">All lawyers</a></p>
+    <h1>{{ lawyer.name }}</h1>
+    <p class="role">{{ lawyer.designation }} · {{ lawyer.specialization }}</p>
+    {{ lawyer.bio|linebreaks }}
+    {% if lawyer.education_list %}
+    <h2>Education</h2><ul>{% for e in lawyer.education_list %}<li>{{ e }}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if lawyer.cases_list %}
+    <h2>Notable matters</h2><ul>{% for c in lawyer.cases_list %}<li>{{ c }}</li>{% endfor %}</ul>
+    {% endif %}
+  </article>
+</section>
+{% endblock %}

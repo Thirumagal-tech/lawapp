@@ -1,0 +1,8 @@
+{% extends "core/base.html" %}
+{% block title %}Practice areas – {{ FIRM.name }}{% endblock %}
+{% block content %}
+<section class="section">
+  <h1>Practice areas</h1>
+  <div class="grid">{% for a in areas %}<div class="area"><h3>{{ a.title }}</h3><p>{{ a.description }}</p></div>{% endfor %}</div>
+</section>
+{% endblock %}
