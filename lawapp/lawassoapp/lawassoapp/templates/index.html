@@ -1,0 +1,154 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law & Justice Journal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+
+    <style>
+        .hero-image{
+            height:500px;
+            width:100%;
+            object-fit:cover;
+        }
+
+        .post-image{
+            height:250px;
+            width:100%;
+            object-fit:cover;
+        }
+
+        .pagination{
+            justify-content:center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-dark text-white p-3">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-4">
+                    <h3>New Law Association</h3>
+                </div>
+
+                <div class="col-md-8">
+                    <div class="d-flex justify-content-md-end justify-content-center gap-4">
+                        <a href="#" class="text-light text-decoration-none">Home</a>
+                        <a href="#" class="text-light text-decoration-none">Legal News</a>
+                        <a href="#" class="text-light text-decoration-none">Articles</a>
+                        <a href="#" class="text-light text-decoration-none">About</a>
+                        <a href="#" class="text-light text-decoration-none">Contact</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Image -->
+    <div class="container-fluid p-0">
+        <img src="{% static 'images/lawimg.avif' %}"
+             class="hero-image"
+             alt="Law Banner">
+    </div>
+
+    <!-- Content -->
+    <div class="container my-5">
+
+        <div class="row mb-4">
+
+            <div class="col-md-6">
+                <h2>ADVOCATES</h2>
+            </div>
+
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search Posts">
+
+                    <button class="btn btn-primary">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Posts Row -->
+        <div class="row">
+
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card shadow h-100">
+
+                    <img src="{% static 'C:\Users\Admin\OneDrive\Desktop\Python39\django_projects\lawapp\lawassoapp\lawassoapp\static\images\kgsureshpic.jpeg' %}"
+                         class="post-image"
+                         alt="Law Image">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                           K.G.Suresh
+                        </h5>
+
+                        <p class="card-text">
+                            Explore legal insights, court updates, and articles that
+                            help build awareness about law and justice.
+                        </p>
+
+                    </div>
+
+                    <div class="card-footer bg-white d-flex justify-content-between">
+                        <a href="./detail.html">Read More</a>
+
+                        <a href="#"
+                           class="text-decoration-none fw-bold text-dark">
+                            Legal
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card shadow h-100">
+
+                    <img src="{% static 'C:\Users\Admin\OneDrive\Desktop\Python39\django_projects\lawapp\lawassoapp\lawassoapp\static\images\Professional Advocate Portrait.png' %}"
+                         class="post-image"
+                         alt="Law Image">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            J.Yuvaraj
+                        </h5>
+
+                        <p class="card-text">
+                            Learn about fundamental rights, legal protections,
+                            and important constitutional principles.
+                        </p>
+
+                    </div>
+
+                    <div class="card-footer bg-white d-flex justify-content-between">
+                        <a href="{%url './detail.html'%}">Read more</a>
+
+                        <a href="#"
+                           class="text-decoration-none fw-bold text-dark">
+                            Rights
+                        </a>
+                    </div>
+
+            
